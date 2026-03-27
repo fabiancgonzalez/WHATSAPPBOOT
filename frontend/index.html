@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Recordatorios - WhatsAppBot Fisio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Panel de Recordatorios</h1>
+  <section>
+    <button id="refresh">Actualizar lista</button>
+    <a href="nuevorecordatorio.html"><button type="button">Agregar recordatorio</button></a>
+    <table id="reminders">
+      <thead>
+        <tr>
+          <th>Paciente</th>
+          <th>Teléfono</th>
+          <th>Fecha/Hora</th>
+          <th>Enviado</th>
+          <th>Editar</th>
+          <th>Eliminar</th>
+          <th>Enviar</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <script src="app.js"></script>
+  <script src="edit.js"></script>
+  <script src="crud.js"></script>
+</body>
+</html>

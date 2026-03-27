@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuevo Recordatorio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Agregar Nuevo Recordatorio</h1>
+  <form id="newReminderForm">
+    <label>Nombre del paciente:<br>
+      <input type="text" name="name" required>
+    </label><br><br>
+    <label>Teléfono:<br>
+      <input type="text" name="phone" required>
+    </label><br><br>
+    <label>Fecha y hora:<br>
+      <input type="datetime-local" name="start" required>
+    </label><br><br>
+    <button type="submit">Guardar</button>
+    <a href="index.html">Cancelar</a>
+  </form>
+  <script>
+    document.getElementById('newReminderForm').onsubmit = async function(e) {
+      e.preventDefault();
+      const form = e.target;
+      const data = {
+        name: form.name.value,
+        phone: form.phone.value,
+        start: new Date(form.start.value).getTime(),
+        reminderSent: false
+      };
+      const res = await fetch('/api/reminders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      if (res.ok) {
+        window.location.href = 'index.html';
+      } else {
+        alert('Error al guardar el recordatorio');
+      }
+    };
+  </script>
+</body>
+</html>

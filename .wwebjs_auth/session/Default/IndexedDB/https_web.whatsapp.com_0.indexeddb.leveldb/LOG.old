@@ -1,0 +1,22 @@
+2026/03/27-15:37:28.120 2ec0 Reusing MANIFEST C:\Users\User\OneDrive\Aplicaciones\WHATSAPPBOOT\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/27-15:37:28.120 2ec0 Recovering log #178
+2026/03/27-15:37:28.142 2ec0 Reusing old log C:\Users\User\OneDrive\Aplicaciones\WHATSAPPBOOT\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000178.log 
+2026/03/27-15:37:34.656 2ec0 Level-0 table #188: started
+2026/03/27-15:37:34.681 2ec0 Level-0 table #188: 1145055 bytes OK
+2026/03/27-15:37:34.683 2ec0 Delete type=0 #178
+2026/03/27-15:37:34.923 2ec0 Compacting 1@1 + 6@2 files
+2026/03/27-15:37:34.980 2ec0 Generated table #189@1: 55167 keys, 2224478 bytes
+2026/03/27-15:37:35.029 2ec0 Generated table #190@1: 15678 keys, 2164097 bytes
+2026/03/27-15:37:35.057 2ec0 Generated table #191@1: 1313 keys, 2138415 bytes
+2026/03/27-15:37:35.140 2ec0 Generated table #192@1: 27112 keys, 2233336 bytes
+2026/03/27-15:37:35.198 2ec0 Generated table #193@1: 53610 keys, 2192193 bytes
+2026/03/27-15:37:35.265 2ec0 Generated table #194@1: 76418 keys, 1769676 bytes
+2026/03/27-15:37:35.265 2ec0 Compacted 1@1 + 6@2 files => 12722195 bytes
+2026/03/27-15:37:35.266 2ec0 compacted to: files[ 0 0 6 0 0 0 0 ]
+2026/03/27-15:37:35.266 2ec0 Delete type=2 #180
+2026/03/27-15:37:35.266 2ec0 Delete type=2 #181
+2026/03/27-15:37:35.267 2ec0 Delete type=2 #182
+2026/03/27-15:37:35.267 2ec0 Delete type=2 #183
+2026/03/27-15:37:35.267 2ec0 Delete type=2 #184
+2026/03/27-15:37:35.267 2ec0 Delete type=2 #185
+2026/03/27-15:37:35.267 2ec0 Delete type=2 #188
